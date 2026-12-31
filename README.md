@@ -1,8 +1,12 @@
 # Classic Cars Dashboard, 1984-1989
 
+**Live dashboard:** https://car-dashboard-brrhtsou8qhanuuszbqoxb.streamlit.app
+
 ## Install and run
     pip install -r requirements.txt
-    python app.py
+    streamlit run streamlit_app.py
+
+A Gradio version can also be run with: python app.py
 
 ## Dataset
 - File: data/big_epa_cars.csv
