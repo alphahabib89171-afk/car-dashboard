@@ -46,7 +46,7 @@ with gr.Blocks(title="Classic Cars of the 1980s") as demo:
     plots = []
     for tab, count in [("Makes and classes", 3), ("Economy", 3), ("Relationships", 2), ("Over time", 2)]:
         with gr.Tab(tab), gr.Row():
-            plots += [gr.Plot(min_width=420) for _ in range(count)]
+            plots += [gr.Plot(min_width=300) for _ in range(count)]
     with gr.Tab("Data"):
         table = gr.Dataframe()
 

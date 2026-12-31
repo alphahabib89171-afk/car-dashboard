@@ -41,4 +41,11 @@ STYLE = """<style>
            border-radius: 90px 90px 20px 20px; padding: 18px }
 .meter { flex: 1 1 200px; max-width: 280px }
 .note { text-align: center }
+img, svg { max-width: 100% }
+@media (max-width: 640px) {
+  .hero { padding: 14px }
+  .hero h1 { font-size: 1.4rem }
+  .cluster { gap: 4px; padding: 10px 4px; border-radius: 24px }
+  .meter { flex: 1 1 30%; min-width: 0 }
+}
 </style>"""
